@@ -1,0 +1,34 @@
+<idea-plugin>
+  <id>com.diveluxsaunahat.saunacedar</id>
+  <name>Sauna Cedar</name>
+  <version>1.0.0</version>
+  <vendor url="https://diveluxsaunahat.com/pages/sauna-tools" email="diveluxstore@gmail.com">DIVELUX</vendor>
+  <idea-version since-build="233"/>
+  <description><![CDATA[
+<p>A warm light theme in cedar and pale wood tones, with dark ink text and one ember accent.</p>
+<p>Sauna Cedar is a light UI theme plus a matching editor color scheme for JetBrains IDEs.
+The window chrome is pale cedar, the editor is light wood, and the accent color marks only
+the active tab, focus rings and the caret.</p>
+<ul>
+  <li>Readable first: every code token passes WCAG AA contrast (at least 4.5:1) on the editor
+      background, the caret row and the selection. Plain text is about 13.7:1.</li>
+  <li>Calm syntax colors: rust keywords, moss strings, deep blue functions, plum numbers and
+      constants, italic brown comments.</li>
+  <li>Soft ember-tint selection with dark text, never a loud fill.</li>
+  <li>Colors only: no code, no settings, nothing collected.</li>
+</ul>
+<p>To switch: <b>Settings | Appearance &amp; Behavior | Appearance | Theme</b>, choose <b>Sauna Cedar</b>.
+The editor scheme is applied with the theme and can also be picked in <b>Editor | Color Scheme</b>.</p>
+<p>Source code, contrast table and a Vim port of the same palette:
+<a href="https://github.com/divelux/sauna-cedar-themes">github.com/divelux/sauna-cedar-themes</a> (MIT license).</p>
+<p>Made by DIVELUX, a small family brand in Irvine, California.
+More free sauna tools: <a href="https://diveluxsaunahat.com/pages/sauna-tools">diveluxsaunahat.com/pages/sauna-tools</a>.</p>
+]]></description>
+  <change-notes><![CDATA[
+<p>1.0.0: First release. Light UI theme and editor color scheme with WCAG AA contrast for all code tokens.</p>
+]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="5c3f9a2e-7d41-4b8e-9a63-2f1d0e8b6c47" path="/themes/SaunaCedar.theme.json"/>
+  </extensions>
+</idea-plugin>

@@ -1,0 +1,4 @@
+IntelliJ Plugin Verifier 1.411, check-plugin jetbrains/dist/sauna-cedar-1.0.0.jar (2026-11-30)
+
+com.diveluxsaunahat.saunacedar:1.0.0 against IU-243.21565.193 (IntelliJ IDEA 2024.3): Compatible
+  Dynamic Plugin Eligibility: Plugin can probably be enabled or disabled without IDE restart

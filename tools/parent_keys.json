@@ -1,0 +1,1463 @@
+{
+ "AI_INLAY_BUTTON_DEFAULT": {
+  "contrast_default_on_ours": 6.31,
+  "default_fg": "#494b57",
+  "other": {
+   "EFFECT_COLOR": "834df0"
+  },
+  "token": null
+ },
+ "AI_INLAY_BUTTON_FOCUSED": {
+  "contrast_default_on_ours": 6.31,
+  "default_fg": "#494b57",
+  "other": {
+   "EFFECT_COLOR": "a177f4"
+  },
+  "token": null
+ },
+ "AI_INLAY_BUTTON_HOVERED": {
+  "contrast_default_on_ours": 6.31,
+  "default_fg": "#494b57",
+  "other": {
+   "EFFECT_COLOR": "a177f4"
+  },
+  "token": null
+ },
+ "ANNOTATION_NAME_ATTRIBUTES": {
+  "contrast_default_on_ours": 3.06,
+  "default_fg": "#808000",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "1",
+   "FONT_TYPE": null
+  },
+  "token": "warning"
+ },
+ "BASH.EXTERNAL_COMMAND": {
+  "contrast_default_on_ours": 3.64,
+  "default_fg": "#0073bf",
+  "other": {},
+  "token": "function"
+ },
+ "BASH.FUNCTION_CALL": {
+  "contrast_default_on_ours": 2.55,
+  "default_fg": "#c57633",
+  "other": {},
+  "token": "function"
+ },
+ "BASH.FUNCTION_DEF_NAME": {
+  "contrast_default_on_ours": 2.55,
+  "default_fg": "#c57633",
+  "other": {},
+  "token": "function"
+ },
+ "BASH.INTERNAL_COMMAND": {
+  "contrast_default_on_ours": 10.21,
+  "default_fg": "#0b0c95",
+  "other": {},
+  "token": "function"
+ },
+ "BLOCK_TERMINAL_BLACK": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "0",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_BLACK_BRIGHT": {
+  "contrast_default_on_ours": 3.6,
+  "default_fg": "#6C707E",
+  "other": {
+   "BACKGROUND": "A8ADBD",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_BLUE": {
+  "contrast_default_on_ours": 4.29,
+  "default_fg": "#225CD6",
+  "other": {
+   "BACKGROUND": "F5ED4",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_BLUE_BRIGHT": {
+  "contrast_default_on_ours": 2.11,
+  "default_fg": "#009DFF",
+  "other": {
+   "BACKGROUND": "4DACFF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_COMMAND": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "function"
+ },
+ "BLOCK_TERMINAL_CURRENT_SEARCH_ENTRY": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "FF941A"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_CYAN": {
+  "contrast_default_on_ours": 3.74,
+  "default_fg": "#007A80",
+  "other": {
+   "BACKGROUND": "AA5AB",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_CYAN_BRIGHT": {
+  "contrast_default_on_ours": 1.58,
+  "default_fg": "#31C4B3",
+  "other": {
+   "BACKGROUND": "2EDCE5",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_GENERATE_COMMAND_PROMPT_TEXT": {
+  "contrast_default_on_ours": 4.35,
+  "default_fg": "#7444D4",
+  "other": {},
+  "token": "function"
+ },
+ "BLOCK_TERMINAL_GREEN": {
+  "contrast_default_on_ours": 3.73,
+  "default_fg": "#357D1F",
+  "other": {
+   "BACKGROUND": "3DA154",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_GREEN_BRIGHT": {
+  "contrast_default_on_ours": 1.55,
+  "default_fg": "#3DCC3D",
+  "other": {
+   "BACKGROUND": "4FE34F",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_MAGENTA": {
+  "contrast_default_on_ours": 4.71,
+  "default_fg": "#6E32E5",
+  "other": {
+   "BACKGROUND": "A95EFF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_MAGENTA_BRIGHT": {
+  "contrast_default_on_ours": 2.28,
+  "default_fg": "#D659FF",
+  "other": {
+   "BACKGROUND": "EC73FF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_RED": {
+  "contrast_default_on_ours": 3.74,
+  "default_fg": "#C93645",
+  "other": {
+   "BACKGROUND": "D43B48",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_RED_BRIGHT": {
+  "contrast_default_on_ours": 2.29,
+  "default_fg": "#FF5462",
+  "other": {
+   "BACKGROUND": "FA4352",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_SEARCH_ENTRY": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "FFEA00"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_WHITE": {
+  "contrast_default_on_ours": 1.33,
+  "default_fg": "#BEC0C5",
+  "other": {
+   "BACKGROUND": "DCDEE3",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_WHITE_BRIGHT": {
+  "contrast_default_on_ours": 1.08,
+  "default_fg": "#D2D4D9",
+  "other": {
+   "BACKGROUND": "FFFFFF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_YELLOW": {
+  "contrast_default_on_ours": 1.87,
+  "default_fg": "#B2A400",
+  "other": {
+   "BACKGROUND": "BD8317",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BLOCK_TERMINAL_YELLOW_BRIGHT": {
+  "contrast_default_on_ours": 1.4,
+  "default_fg": "#D4BB00",
+  "other": {
+   "BACKGROUND": "FFCD1A",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "BREADCRUMBS_CURRENT": {
+  "contrast_default_on_ours": 5.19,
+  "default_fg": "#585858",
+  "other": {
+   "BACKGROUND": "d6d6d6"
+  },
+  "token": null
+ },
+ "BREADCRUMBS_DEFAULT": {
+  "contrast_default_on_ours": 5.19,
+  "default_fg": "#585858",
+  "other": {},
+  "token": null
+ },
+ "BREADCRUMBS_HOVERED": {
+  "contrast_default_on_ours": 5.19,
+  "default_fg": "#585858",
+  "other": {
+   "BACKGROUND": "e0e0e0"
+  },
+  "token": null
+ },
+ "BREADCRUMBS_INACTIVE": {
+  "contrast_default_on_ours": 5.19,
+  "default_fg": "#585858",
+  "other": {},
+  "token": null
+ },
+ "COMPOSE_INVISIBLE_PORT_BUTTON": {
+  "contrast_default_on_ours": 1.07,
+  "default_fg": "#D3D5DB",
+  "other": {
+   "EFFECT_COLOR": "D3D5DB"
+  },
+  "token": null
+ },
+ "COMPOSE_SERVICE_STATUS_ERROR": {
+  "contrast_default_on_ours": 3.66,
+  "default_fg": "#CC3645",
+  "other": {
+   "BACKGROUND": "E55765"
+  },
+  "token": "error"
+ },
+ "COMPOSE_SERVICE_STATUS_NEUTRAL": {
+  "contrast_default_on_ours": 3.6,
+  "default_fg": "#6C707E",
+  "other": {
+   "BACKGROUND": "A8ADBD"
+  },
+  "token": null
+ },
+ "COMPOSE_SERVICE_STATUS_SUCCESS": {
+  "contrast_default_on_ours": 3.64,
+  "default_fg": "#1F8039",
+  "other": {
+   "BACKGROUND": "208A3C"
+  },
+  "token": null
+ },
+ "CONSOLE_BLACK_OUTPUT": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "000000",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_BLUE_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 3.76,
+  "default_fg": "#2D61F0",
+  "other": {
+   "BACKGROUND": "95C2FF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_BLUE_OUTPUT": {
+  "contrast_default_on_ours": 5.59,
+  "default_fg": "#063FDB",
+  "other": {
+   "BACKGROUND": "C4DBFA",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_CYAN_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 1.62,
+  "default_fg": "#15C1C1",
+  "other": {
+   "BACKGROUND": "8CF1F1",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_CYAN_OUTPUT": {
+  "contrast_default_on_ours": 2.91,
+  "default_fg": "#028E8E",
+  "other": {
+   "BACKGROUND": "BFEEEE",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_DARKGRAY_OUTPUT": {
+  "contrast_default_on_ours": 4.25,
+  "default_fg": "#656565",
+  "other": {
+   "BACKGROUND": "B7B7B7",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_ERROR_OUTPUT": {
+  "contrast_default_on_ours": 8.05,
+  "default_fg": "#7f0000",
+  "other": {
+   "FONT_TYPE": null
+  },
+  "token": "error"
+ },
+ "CONSOLE_GRAY_OUTPUT": {
+  "contrast_default_on_ours": 2.27,
+  "default_fg": "#929292",
+  "other": {
+   "BACKGROUND": "E6E6E6",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_GREEN_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 2.02,
+  "default_fg": "#16B42C",
+  "other": {
+   "BACKGROUND": "85F399",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_GREEN_OUTPUT": {
+  "contrast_default_on_ours": 3.88,
+  "default_fg": "#067D17",
+  "other": {
+   "BACKGROUND": "B5E7BE",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_MAGENTA_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 2.72,
+  "default_fg": "#E617E6",
+  "other": {
+   "BACKGROUND": "FBACFB",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_MAGENTA_OUTPUT": {
+  "contrast_default_on_ours": 4.25,
+  "default_fg": "#B309B3",
+  "other": {
+   "BACKGROUND": "F3D2F3",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_NORMAL_OUTPUT": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {},
+  "token": "text"
+ },
+ "CONSOLE_RED_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 2.85,
+  "default_fg": "#FF1616",
+  "other": {
+   "BACKGROUND": "FE7277",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_RED_OUTPUT": {
+  "contrast_default_on_ours": 4.2,
+  "default_fg": "#CE0505",
+  "other": {
+   "BACKGROUND": "FCA4A7",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_SYSTEM_OUTPUT": {
+  "contrast_default_on_ours": 11.73,
+  "default_fg": "#00007f",
+  "other": {},
+  "token": "text"
+ },
+ "CONSOLE_USER_INPUT": {
+  "contrast_default_on_ours": 3.8,
+  "default_fg": "#007f00",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "text"
+ },
+ "CONSOLE_WHITE_OUTPUT": {
+  "contrast_default_on_ours": 1.21,
+  "default_fg": "#C9C9C9",
+  "other": {
+   "BACKGROUND": "FFFFFF",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_YELLOW_BRIGHT_OUTPUT": {
+  "contrast_default_on_ours": 1.23,
+  "default_fg": "#ECC32C",
+  "other": {
+   "BACKGROUND": "FFE055",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CONSOLE_YELLOW_OUTPUT": {
+  "contrast_default_on_ours": 2.31,
+  "default_fg": "#B28C00",
+  "other": {
+   "BACKGROUND": "F7E79F",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": null,
+   "FONT_TYPE": "0"
+  },
+  "token": "text"
+ },
+ "CTRL_CLICKABLE": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "EFFECT_COLOR": "0000ff",
+   "EFFECT_TYPE": "1"
+  },
+  "token": null
+ },
+ "CUSTOM_INVALID_STRING_ESCAPE_ATTRIBUTES": {
+  "contrast_default_on_ours": 3.75,
+  "default_fg": "#008000",
+  "other": {
+   "BACKGROUND": "ffcccc",
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": null
+  },
+  "token": "error"
+ },
+ "CUSTOM_KEYWORD1_ATTRIBUTES": {
+  "contrast_default_on_ours": 11.68,
+  "default_fg": "#000080",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "CUSTOM_KEYWORD2_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "CUSTOM_KEYWORD3_ATTRIBUTES": {
+  "contrast_default_on_ours": 4.95,
+  "default_fg": "#006666",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "CUSTOM_KEYWORD4_ATTRIBUTES": {
+  "contrast_default_on_ours": 9.79,
+  "default_fg": "#660000",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "CUSTOM_LINE_COMMENT_ATTRIBUTES": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "2"
+  },
+  "token": "comment"
+ },
+ "CUSTOM_MULTI_LINE_COMMENT_ATTRIBUTES": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "2"
+  },
+  "token": "comment"
+ },
+ "CUSTOM_NUMBER_ATTRIBUTES": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null
+  },
+  "token": "number"
+ },
+ "CUSTOM_STRING_ATTRIBUTES": {
+  "contrast_default_on_ours": 3.75,
+  "default_fg": "#008000",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "string"
+ },
+ "CUSTOM_VALID_STRING_ESCAPE_ATTRIBUTES": {
+  "contrast_default_on_ours": 11.68,
+  "default_fg": "#000080",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "string"
+ },
+ "DEBUGGER_INLINED_VALUES": {
+  "contrast_default_on_ours": 2.66,
+  "default_fg": "#868686",
+  "other": {
+   "EFFECT_TYPE": "0",
+   "FONT_TYPE": "2"
+  },
+  "token": "text"
+ },
+ "DEBUGGER_INLINED_VALUES_EXECUTION_LINE": {
+  "contrast_default_on_ours": 1.47,
+  "default_fg": "#a9b7d6",
+  "other": {
+   "EFFECT_TYPE": "0",
+   "FONT_TYPE": "2"
+  },
+  "token": "text"
+ },
+ "DEBUGGER_INLINED_VALUES_MODIFIED": {
+  "contrast_default_on_ours": 2.31,
+  "default_fg": "#ca8021",
+  "other": {
+   "EFFECT_TYPE": "0",
+   "FONT_TYPE": "2"
+  },
+  "token": "text"
+ },
+ "DEBUGGER_SMART_STEP_INTO_SELECTION": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "F2B3FF",
+   "EFFECT_COLOR": "CC29CC",
+   "EFFECT_TYPE": "0"
+  },
+  "token": null
+ },
+ "DEBUGGER_SMART_STEP_INTO_TARGET": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "E2D3F0"
+  },
+  "token": null
+ },
+ "DEFAULT_ATTRIBUTE": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "attribute"
+ },
+ "DEFAULT_BLOCK_COMMENT": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "comment"
+ },
+ "DEFAULT_CONSTANT": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "FONT_TYPE": "3"
+  },
+  "token": "constant"
+ },
+ "DEFAULT_DOC_COMMENT": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "docComment"
+ },
+ "DEFAULT_DOC_COMMENT_TAG_VALUE": {
+  "contrast_default_on_ours": 7.92,
+  "default_fg": "#3d3d3d",
+  "other": {
+   "FONT_TYPE": "3"
+  },
+  "token": "docComment"
+ },
+ "DEFAULT_ENTITY": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "number"
+ },
+ "DEFAULT_IDENTIFIER": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {},
+  "token": "text"
+ },
+ "DEFAULT_INSTANCE_FIELD": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "number"
+ },
+ "DEFAULT_INVALID_STRING_ESCAPE": {
+  "contrast_default_on_ours": 3.75,
+  "default_fg": "#008000",
+  "other": {
+   "BACKGROUND": "ffcccc",
+   "FONT_TYPE": null
+  },
+  "token": "error"
+ },
+ "DEFAULT_KEYWORD": {
+  "contrast_default_on_ours": 11.68,
+  "default_fg": "#000080",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "DEFAULT_LINE_COMMENT": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "comment"
+ },
+ "DEFAULT_METADATA": {
+  "contrast_default_on_ours": 3.06,
+  "default_fg": "#808000",
+  "other": {},
+  "token": "warning"
+ },
+ "DEFAULT_NUMBER": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {},
+  "token": "number"
+ },
+ "DEFAULT_STATIC_FIELD": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "number"
+ },
+ "DEFAULT_STRING": {
+  "contrast_default_on_ours": 3.75,
+  "default_fg": "#008000",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "string"
+ },
+ "DEFAULT_VALID_STRING_ESCAPE": {
+  "contrast_default_on_ours": 11.68,
+  "default_fg": "#000080",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "string"
+ },
+ "DELETED_TEXT_ATTRIBUTES": {
+  "contrast_default_on_ours": 1.29,
+  "default_fg": "#c3c3c3",
+  "other": {
+   "BACKGROUND": "f0f0f0",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "1"
+  },
+  "token": "attribute"
+ },
+ "DOC_TIPS_SHORTCUT": {
+  "contrast_default_on_ours": 3.72,
+  "default_fg": "#6e6e6e",
+  "other": {
+   "EFFECT_COLOR": "A8ADBD",
+   "EFFECT_TYPE": "0"
+  },
+  "token": null
+ },
+ "EXECUTIONPOINT_ATTRIBUTES": {
+  "contrast_default_on_ours": 1.19,
+  "default_fg": "#ffffff",
+  "other": {
+   "BACKGROUND": "2154a6",
+   "EFFECT_COLOR": null,
+   "ERROR_STRIPE_COLOR": "2154a6"
+  },
+  "token": "attribute"
+ },
+ "FOLDED_TEXT_ATTRIBUTES": {
+  "contrast_default_on_ours": 4.19,
+  "default_fg": "#666666",
+  "other": {
+   "BACKGROUND": "ecfaeb",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "1",
+   "FONT_TYPE": "1"
+  },
+  "token": "attribute"
+ },
+ "FOLLOWED_HYPERLINK_ATTRIBUTES": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "BACKGROUND": "e9e9e9",
+   "EFFECT_COLOR": "0000ff",
+   "EFFECT_TYPE": "1"
+  },
+  "token": "function"
+ },
+ "GROOVY_KEYWORD": {
+  "contrast_default_on_ours": 14.17,
+  "default_fg": "#000043",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "HTTP_REQUEST_MULTIPART_BOUNDARY": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "FONT_TYPE": "3"
+  },
+  "token": null
+ },
+ "HTTP_REQUEST_PARAMETER_NAME": {
+  "contrast_default_on_ours": 3.26,
+  "default_fg": "#7A7A43",
+  "other": {
+   "FONT_TYPE": "0"
+  },
+  "token": "attribute"
+ },
+ "HTTP_REQUEST_PARAMETER_VALUE": {
+  "contrast_default_on_ours": 3.17,
+  "default_fg": "#458383",
+  "other": {
+   "FONT_TYPE": "0"
+  },
+  "token": "attribute"
+ },
+ "HYPERLINK_ATTRIBUTES": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": "0000ff",
+   "EFFECT_TYPE": "1"
+  },
+  "token": "function"
+ },
+ "IMPLICIT_ANONYMOUS_CLASS_PARAMETER_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null
+  },
+  "token": "type"
+ },
+ "INLAY_BUTTON_DEFAULT": {
+  "contrast_default_on_ours": 1.91,
+  "default_fg": "#9DA0A8",
+  "other": {
+   "EFFECT_COLOR": "ffffff33"
+  },
+  "token": null
+ },
+ "INLAY_BUTTON_FOCUSED": {
+  "contrast_default_on_ours": 1.91,
+  "default_fg": "#9DA0A8",
+  "other": {
+   "EFFECT_COLOR": "ffffff52"
+  },
+  "token": null
+ },
+ "INLAY_BUTTON_HINT": {
+  "contrast_default_on_ours": 2.68,
+  "default_fg": "#818594",
+  "other": {},
+  "token": null
+ },
+ "INLAY_BUTTON_HOVERED": {
+  "contrast_default_on_ours": 1.91,
+  "default_fg": "#9DA0A8",
+  "other": {
+   "EFFECT_COLOR": "ffffff52"
+  },
+  "token": null
+ },
+ "INLAY_DEFAULT": {
+  "contrast_default_on_ours": 3.13,
+  "default_fg": "#7a7a7a",
+  "other": {
+   "BACKGROUND": "ededed"
+  },
+  "token": null
+ },
+ "INLAY_TEXT_WITHOUT_BACKGROUND": {
+  "contrast_default_on_ours": 3.13,
+  "default_fg": "#7a7a7a",
+  "other": {},
+  "token": "text"
+ },
+ "INLINE_PARAMETER_HINT": {
+  "contrast_default_on_ours": 3.13,
+  "default_fg": "#7a7a7a",
+  "other": {
+   "BACKGROUND": "ededed"
+  },
+  "token": "attribute"
+ },
+ "INLINE_PARAMETER_HINT_CURRENT": {
+  "contrast_default_on_ours": 4.95,
+  "default_fg": "#5b5b5b",
+  "other": {
+   "BACKGROUND": "bcdaf7"
+  },
+  "token": "attribute"
+ },
+ "INLINE_PARAMETER_HINT_HIGHLIGHTED": {
+  "contrast_default_on_ours": 4.95,
+  "default_fg": "#5b5b5b",
+  "other": {
+   "BACKGROUND": "cccccc"
+  },
+  "token": "attribute"
+ },
+ "INLINE_PROMPT": {
+  "contrast_default_on_ours": 4.35,
+  "default_fg": "#7444D4",
+  "other": {},
+  "token": null
+ },
+ "INLINE_PROMPT_PROGRESS_DARK": {
+  "contrast_default_on_ours": 3.58,
+  "default_fg": "#834DF0",
+  "other": {},
+  "token": null
+ },
+ "INLINE_PROMPT_PROGRESS_LIGHT": {
+  "contrast_default_on_ours": 1.1,
+  "default_fg": "#DCCBFB",
+  "other": {},
+  "token": null
+ },
+ "INLINE_SUGGESTION": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": null
+ },
+ "INSTANCE_FIELD_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": "attribute"
+ },
+ "INVISIBLE_INLAY_BUTTON": {
+  "contrast_default_on_ours": 1.07,
+  "default_fg": "#D3D5DB",
+  "other": {
+   "EFFECT_COLOR": "0000000F"
+  },
+  "token": null
+ },
+ "IntelliJComposableCallTextAttributes": {
+  "contrast_default_on_ours": 2.76,
+  "default_fg": "#009900",
+  "other": {},
+  "token": "function"
+ },
+ "JS.GLOBAL_VARIABLE": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "FONT_TYPE": "3"
+  },
+  "token": "number"
+ },
+ "JS.INSTANCE_MEMBER_FUNCTION": {
+  "contrast_default_on_ours": 4.73,
+  "default_fg": "#914C07",
+  "other": {},
+  "token": "function"
+ },
+ "JS.LOCAL_VARIABLE": {
+  "contrast_default_on_ours": 3.17,
+  "default_fg": "#458383",
+  "other": {},
+  "token": "text"
+ },
+ "JS.REGEXP": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {},
+  "token": "string"
+ },
+ "KUBERNETES_POD_STATUS_ERROR": {
+  "contrast_default_on_ours": 3.66,
+  "default_fg": "#CC3645",
+  "other": {
+   "BACKGROUND": "E5576526"
+  },
+  "token": "error"
+ },
+ "KUBERNETES_POD_STATUS_OTHER": {
+  "contrast_default_on_ours": 3.6,
+  "default_fg": "#6C707E",
+  "other": {
+   "BACKGROUND": "A8ADBD26"
+  },
+  "token": null
+ },
+ "KUBERNETES_POD_STATUS_SUCCESS": {
+  "contrast_default_on_ours": 3.64,
+  "default_fg": "#1F8039",
+  "other": {
+   "BACKGROUND": "208A3C26"
+  },
+  "token": null
+ },
+ "LINE_FULL_COVERAGE": {
+  "contrast_default_on_ours": 1.06,
+  "default_fg": "#ccffcc",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": null
+ },
+ "LINE_NONE_COVERAGE": {
+  "contrast_default_on_ours": 1.04,
+  "default_fg": "#ffcccc",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": null
+ },
+ "LINE_PARTIAL_COVERAGE": {
+  "contrast_default_on_ours": 1.16,
+  "default_fg": "#ffffcc",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "1"
+  },
+  "token": null
+ },
+ "LOG_DEBUG_OUTPUT": {
+  "contrast_default_on_ours": 1.46,
+  "default_fg": "#00cccc",
+  "other": {},
+  "token": "text"
+ },
+ "LOG_ERROR_OUTPUT": {
+  "contrast_default_on_ours": 4.26,
+  "default_fg": "#cd0000",
+  "other": {
+   "FONT_TYPE": null
+  },
+  "token": "error"
+ },
+ "LOG_EXPIRED_ENTRY": {
+  "contrast_default_on_ours": 5.44,
+  "default_fg": "#555555",
+  "other": {},
+  "token": null
+ },
+ "LOG_INFO_OUTPUT": {
+  "contrast_default_on_ours": 1.57,
+  "default_fg": "#00cd00",
+  "other": {},
+  "token": "text"
+ },
+ "LOG_VERBOSE_OUTPUT": {
+  "contrast_default_on_ours": 6.86,
+  "default_fg": "#0000ee",
+  "other": {},
+  "token": "text"
+ },
+ "LOG_WARNING_OUTPUT": {
+  "contrast_default_on_ours": 3.13,
+  "default_fg": "#a66f00",
+  "other": {},
+  "token": "warning"
+ },
+ "List/map to object conversion": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "type"
+ },
+ "MARKDOWN_BLOCK_QUOTE_MARKER": {
+  "contrast_default_on_ours": 2.45,
+  "default_fg": "#8C8C8C",
+  "other": {},
+  "token": "string"
+ },
+ "MARKDOWN_CODE_BLOCK": {
+  "contrast_default_on_ours": 14.61,
+  "default_fg": "#080808",
+  "other": {
+   "BACKGROUND": "F4F7F9",
+   "FONT_TYPE": "0"
+  },
+  "token": "string"
+ },
+ "MARKDOWN_CODE_FENCE": {
+  "contrast_default_on_ours": 14.61,
+  "default_fg": "#080808",
+  "other": {
+   "BACKGROUND": "F4F7F9",
+   "FONT_TYPE": "0"
+  },
+  "token": null
+ },
+ "MARKDOWN_CODE_SPAN": {
+  "contrast_default_on_ours": 14.61,
+  "default_fg": "#080808",
+  "other": {
+   "BACKGROUND": "F4F7F9",
+   "FONT_TYPE": "0"
+  },
+  "token": "string"
+ },
+ "MARKDOWN_HEADER": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "cccccc"
+  },
+  "token": "keyword"
+ },
+ "MERMAID_CONSTANT": {
+  "contrast_default_on_ours": 7.57,
+  "default_fg": "#660099",
+  "other": {},
+  "token": "constant"
+ },
+ "MERMAID_DIAGRAM_NAME": {
+  "contrast_default_on_ours": 7.21,
+  "default_fg": "#0033B3",
+  "other": {
+   "FONT_TYPE": "3"
+  },
+  "token": "text"
+ },
+ "MERMAID_EDGE": {
+  "contrast_default_on_ours": 3.48,
+  "default_fg": "#008080",
+  "other": {},
+  "token": null
+ },
+ "MERMAID_FRONTMATTER_DELIMITER": {
+  "contrast_default_on_ours": 6.05,
+  "default_fg": "#871094",
+  "other": {},
+  "token": "operator"
+ },
+ "MERMAID_GENERIC": {
+  "contrast_default_on_ours": 3.52,
+  "default_fg": "#007E8A",
+  "other": {},
+  "token": "type"
+ },
+ "MERMAID_IDENTIFIER": {
+  "contrast_default_on_ours": 3.89,
+  "default_fg": "#94558D",
+  "other": {},
+  "token": "text"
+ },
+ "MERMAID_KEYWORD": {
+  "contrast_default_on_ours": 5.16,
+  "default_fg": "#174AD4",
+  "other": {
+   "FONT_TYPE": "2"
+  },
+  "token": "keyword"
+ },
+ "MERMAID_TITLE": {
+  "contrast_default_on_ours": 3.52,
+  "default_fg": "#007E8A",
+  "other": {},
+  "token": "keyword"
+ },
+ "NOT_USED_ELEMENT_ATTRIBUTES": {
+  "contrast_default_on_ours": 2.88,
+  "default_fg": "#808080",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "ERROR_STRIPE_COLOR": "ebc700"
+  },
+  "token": "attribute"
+ },
+ "RAINBOW_COLOR0": {
+  "contrast_default_on_ours": 4.75,
+  "default_fg": "#9b3b6a",
+  "other": {},
+  "token": null
+ },
+ "RAINBOW_COLOR1": {
+  "contrast_default_on_ours": 6.51,
+  "default_fg": "#114d77",
+  "other": {},
+  "token": null
+ },
+ "RAINBOW_COLOR2": {
+  "contrast_default_on_ours": 2.3,
+  "default_fg": "#bc8650",
+  "other": {},
+  "token": null
+ },
+ "RAINBOW_COLOR3": {
+  "contrast_default_on_ours": 6.29,
+  "default_fg": "#005910",
+  "other": {},
+  "token": null
+ },
+ "RAINBOW_COLOR4": {
+  "contrast_default_on_ours": 3.46,
+  "default_fg": "#bc5150",
+  "other": {},
+  "token": null
+ },
+ "SASS_MIXIN": {
+  "contrast_default_on_ours": 3.48,
+  "default_fg": "#008080",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": null
+ },
+ "SQL_OUTER_QUERY_COLUMN": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "EFFECT_COLOR": "660e7a",
+   "EFFECT_TYPE": "1",
+   "FONT_TYPE": "1"
+  },
+  "token": "type"
+ },
+ "STATIC_FIELD_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "2"
+  },
+  "token": "attribute"
+ },
+ "STATIC_FINAL_FIELD_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.03,
+  "default_fg": "#660e7a",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "3"
+  },
+  "token": "attribute"
+ },
+ "TEMPLATE_VARIABLE_ATTRIBUTES": {
+  "contrast_default_on_ours": 8.05,
+  "default_fg": "#7f0000",
+  "other": {
+   "BACKGROUND": null,
+   "FONT_TYPE": "3"
+  },
+  "token": "attribute"
+ },
+ "TEXT_SEARCH_RESULT_ATTRIBUTES": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "BACKGROUND": "ffff00",
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": "71b362",
+   "FONT_TYPE": "0"
+  },
+  "token": "attribute"
+ },
+ "TODO_ATTRIBUTES": {
+  "contrast_default_on_ours": 4.62,
+  "default_fg": "#3a53cf",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "FONT_TYPE": "3"
+  },
+  "token": "attribute"
+ },
+ "TODO_DEFAULT_ATTRIBUTES": {
+  "contrast_default_on_ours": 3.64,
+  "default_fg": "#0073bf",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": "0",
+   "ERROR_STRIPE_COLOR": "54aae3",
+   "FONT_TYPE": "3"
+  },
+  "token": "attribute"
+ },
+ "TS.TYPE_PARAMETER": {
+  "contrast_default_on_ours": 2.51,
+  "default_fg": "#20999d",
+  "other": {},
+  "token": "type"
+ },
+ "TYPE_PARAMETER_NAME_ATTRIBUTES": {
+  "contrast_default_on_ours": 2.51,
+  "default_fg": "#20999d",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null
+  },
+  "token": "type"
+ },
+ "Unresolved reference access": {
+  "contrast_default_on_ours": 15.32,
+  "default_fg": "#000000",
+  "other": {
+   "EFFECT_COLOR": "808080",
+   "EFFECT_TYPE": "5"
+  },
+  "token": "error"
+ },
+ "WRONG_REFERENCES_ATTRIBUTES": {
+  "contrast_default_on_ours": 2.92,
+  "default_fg": "#ff0000",
+  "other": {
+   "BACKGROUND": null,
+   "EFFECT_COLOR": null,
+   "EFFECT_TYPE": null,
+   "FONT_TYPE": null
+  },
+  "token": "error"
+ },
+ "XPATH.FUNCTION": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000FF",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "function"
+ },
+ "XPATH.KEYWORD": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000FF",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "keyword"
+ },
+ "XPATH.XPATH_NAME": {
+  "contrast_default_on_ours": 11.68,
+  "default_fg": "#000080",
+  "other": {
+   "FONT_TYPE": "1"
+  },
+  "token": "text"
+ },
+ "YAML_ANCHOR": {
+  "contrast_default_on_ours": 6.27,
+  "default_fg": "#0000ff",
+  "other": {},
+  "token": null
+ }
+}
